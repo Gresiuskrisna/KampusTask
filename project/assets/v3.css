@@ -1,0 +1,270 @@
+:root {
+  --brand: #3849ec;
+  --paper: white;
+}
+.banner,
+.primary,
+.avatar,
+.plus,
+.score,
+.week .selected,
+.checked .tick,
+.chosen {
+  background: var(--brand);
+  color: white;
+}
+.banner,
+.score {
+  background: linear-gradient(122deg, transparent, #20144720), var(--brand);
+}
+.noProgress .banner,
+.noTasks .columns section:last-child,
+.noClasses .columns section:first-child {
+  display: none;
+}
+.quick {
+  margin: 15px 0;
+  gap: 8px;
+}
+.quick button {
+  min-height: 56px;
+  padding: 10px 2px;
+  gap: 6px;
+  border-radius: 16px;
+}
+.quick button .tile {
+  width: 31px;
+  height: 31px;
+  border-radius: 11px;
+}
+.upnext {
+  display: flex;
+  width: 100%;
+  font-size: 0.76rem;
+  gap: 7px;
+  margin-top: 10px;
+  padding: 11px 12px;
+  text-align: left;
+  color: var(--blue);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+.upnext span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.block {
+  display: grid;
+  gap: 12px;
+  padding: 17px;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+.block progress {
+  accent-color: var(--brand);
+  width: 100%;
+  height: 11px;
+  min-width: 0;
+  flex: 1;
+}
+.block .between small {
+  min-width: 52px;
+}
+.block .link {
+  min-height: 32px;
+  justify-content: flex-start;
+}
+.tools,
+.switch {
+  margin: 14px 0;
+}
+.switch {
+  gap: 6px;
+  margin-top: 0;
+}
+.switch .soft {
+  font-size: 0.81rem;
+  flex: 1;
+  padding: 8px 4px;
+}
+.tools button {
+  font-size: 0.83rem;
+  padding: 10px;
+}
+.check {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 39px;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+.check input[type="checkbox"] {
+  width: 21px;
+  height: 21px;
+  flex: none;
+  accent-color: var(--brand);
+}
+.step {
+  margin-top: 8px;
+}
+.file {
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+#answer {
+  color: var(--blue);
+  font-weight: 750;
+  font-size: 1.04rem;
+}
+.calendar {
+  padding: 12px;
+}
+.calendar .circle {
+  font-size: 1.4rem;
+  width: 38px;
+  height: 38px;
+}
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+  gap: 2px;
+  margin-top: 12px;
+}
+.days button {
+  flex-direction: column;
+  font-size: 0.86rem;
+  border-radius: 12px;
+  min-height: 41px;
+  gap: 0;
+  padding: 5px 0 1px;
+}
+.days .today {
+  background: #dfe6ff;
+  color: #2437b4;
+}
+.days .dim {
+  opacity: 0.44;
+}
+.days i {
+  height: 9px;
+  font-style: normal;
+  font-size: 0.83rem;
+  color: #ef9752;
+  line-height: 9px;
+}
+.calendar > .link {
+  margin: auto;
+  min-height: 36px;
+}
+.focusBox {
+  display: grid;
+  justify-items: center;
+  padding: 25px 12px;
+  gap: 14px;
+}
+.focusBox strong {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  width: min(210px, 65vw);
+  margin: 6px auto 16px;
+  border-radius: 50%;
+  border: 9px solid var(--brand);
+  outline: 7px solid var(--line);
+  font-size: 2.7rem;
+  letter-spacing: -0.06em;
+  font-variant-numeric: tabular-nums;
+}
+button:disabled {
+  opacity: 0.45;
+}
+.night {
+  color-scheme: dark;
+  --bg: #101321;
+  --ink: #f7f7ff;
+  --muted: #b6bdd4;
+  --line: #30374c;
+  --paper: #1c2234;
+  --red: #ff9589;
+}
+.night
+  :is(
+    .card,
+    .circle,
+    .week,
+    .quick button,
+    .search,
+    nav,
+    dialog,
+    .filters .selected,
+    .preview > div
+  ) {
+  background: var(--paper);
+}
+.night
+  :is(
+    .soft,
+    .filters,
+    input,
+    select,
+    textarea,
+    .week .today:not(.selected),
+    .preview
+  ) {
+  background: #292f49;
+  border-color: #3a405a;
+}
+.night .search input {
+  background: transparent;
+}
+.night .memo small {
+  color: #ffcb99;
+}
+.night .danger {
+  background: #422c3d;
+}
+.night nav button:not(.active),
+.night .filters button:not(.selected),
+.night .week button:not(.selected) {
+  color: var(--muted);
+}
+.night .c3 {
+  color: #3445c7;
+}
+.night #toast {
+  background: #303951;
+}
+.night .row:hover {
+  background: #282e41;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .shell main.page header {
+    animation: appear 0.18s ease-out;
+  }
+  @keyframes appear {
+    from {
+      opacity: 0.4;
+      transform: translateY(5px);
+    }
+  }
+}
+@media (max-width: 355px) {
+  .quick button {
+    font-size: 0.72rem;
+  }
+  .upnext {
+    font-size: 0.69rem;
+  }
+  .tools button {
+    font-size: 0.75rem;
+  }
+  .switch .soft {
+    font-size: 0.74rem;
+  }
+}
