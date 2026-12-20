@@ -1,0 +1,11 @@
+<resources>
+ <color name="blue">#3849ec</color>
+ <style name="Kampus" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:windowBackground">#f7f8fc</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:statusBarColor">#f7f8fc</item>
+  <item name="android:navigationBarColor">#ffffff</item>
+  <item name="android:windowLightNavigationBar">true</item>
+  <item name="android:colorAccent">@color/blue</item>
+ </style>
+</resources>
