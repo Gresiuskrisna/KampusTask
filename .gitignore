@@ -1,0 +1,33 @@
+# Signing keys & credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+.env
+.env.*
+!.env.example
+**/password
+**/local.properties
+
+# Build artifacts and downloaded SDK tools
+*.apk
+*.idsig
+/build/*
+!/build/Check.java
+!/build/test.py
+**/node_modules/
+**/__pycache__/
+*.class
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User backups and private workspace files
+KampusTask-*.json
+.codex/
+helpers/
+old/
